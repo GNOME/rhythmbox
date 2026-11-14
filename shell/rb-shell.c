@@ -305,6 +305,7 @@ struct _RBShellPrivate
 	GSettings *plugin_settings;
 	PeasEngine *plugin_engine;
 	PeasExtensionSet *activatable;
+	GPtrArray *new_plugins;
 
 	RBTaskList *task_list;
 };
@@ -797,13 +798,69 @@ extension_removed_cb (PeasExtensionSet *set, PeasPluginInfo *info, PeasExtension
 }
 
 static void
+new_plugins_dialog_response_cb (GtkDialog *dialog, int rsp, RBShell *shell)
+{
+	gtk_widget_hide (GTK_WIDGET (dialog));
+}
+
+static gboolean
+new_plugins_filter (GtkTreeModel *model, GtkTreeIter *iter, RBShell *shell)
+{
+	GValue value = G_VALUE_INIT;
+	PeasPluginInfo *info;
+	const char *module_name;
+
+	gtk_tree_model_get_value (model, iter, 7, &value);	/* PEAS_GTK_PLUGIN_MANAGER_STORE_PLUGIN_COLUMN */
+	if (!G_VALUE_HOLDS_POINTER (&value))
+		return FALSE;
+
+	info = g_value_get_pointer (&value);
+	g_value_unset (&value);
+
+	if (peas_plugin_info_is_builtin (info))
+		return FALSE;
+
+	module_name = peas_plugin_info_get_module_name (info);
+	return g_ptr_array_find_with_equal_func (shell->priv->new_plugins, module_name, g_str_equal, NULL);
+}
+
+static void
+show_new_plugins_dialog (RBShell *shell)
+{
+	GtkWidget *dialog;
+	GtkBuilder *ui;
+	GtkWidget *manager;
+	GtkWidget *view;
+	GtkTreeModel *model, *oldmodel;
+
+	ui = rb_builder_load ("new-plugins-dialog.ui", NULL);
+	dialog = GTK_WIDGET (gtk_builder_get_object (ui, "dialog"));
+
+	g_signal_connect_object (G_OBJECT (dialog), "response", G_CALLBACK (new_plugins_dialog_response_cb), shell, 0);
+
+	gtk_window_set_transient_for (GTK_WINDOW (dialog), GTK_WINDOW (shell->priv->window));
+
+	manager = GTK_WIDGET (gtk_builder_get_object (ui, "plugin-manager"));
+	view = peas_gtk_plugin_manager_get_view (PEAS_GTK_PLUGIN_MANAGER (manager));
+	oldmodel = gtk_tree_view_get_model (GTK_TREE_VIEW (view));
+	model = gtk_tree_model_filter_new (gtk_tree_model_filter_get_model (GTK_TREE_MODEL_FILTER (oldmodel)), NULL);
+	gtk_tree_model_filter_set_visible_func (GTK_TREE_MODEL_FILTER (model),
+						(GtkTreeModelFilterVisibleFunc) new_plugins_filter,
+						shell,
+						NULL);
+	gtk_tree_view_set_model (GTK_TREE_VIEW (view), model);
+	g_object_unref (model);
+
+	gtk_widget_show_all (dialog);
+}
+
+static void
 construct_plugins (RBShell *shell)
 {
 	char *typelib_dir;
 	char *plugindir;
 	char *plugindatadir;
 	char **seen_plugins;
-	GPtrArray *new_plugins = NULL;
 	const GList *plugins;
 	const GList *l;
 	GError *error = NULL;
@@ -818,6 +875,7 @@ construct_plugins (RBShell *shell)
 	shell->priv->plugin_settings = g_settings_new ("org.gnome.rhythmbox.plugins");
 
 	shell->priv->plugin_engine = peas_engine_new ();
+	shell->priv->new_plugins = NULL;
 	/* need an #ifdef for this? */
 	peas_engine_enable_loader (shell->priv->plugin_engine, "python3");
 
@@ -904,10 +962,10 @@ construct_plugins (RBShell *shell)
 		if (rb_str_in_strv (peas_plugin_info_get_module_name (info), (const char **)seen_plugins)) {
 			continue;
 		}
-		if (new_plugins == NULL) {
-			new_plugins = g_ptr_array_new_with_free_func (g_free);
+		if (shell->priv->new_plugins == NULL) {
+			shell->priv->new_plugins = g_ptr_array_new_with_free_func (g_free);
 		}
-		g_ptr_array_add (new_plugins, g_strdup (peas_plugin_info_get_module_name (info)));
+		g_ptr_array_add (shell->priv->new_plugins, g_strdup (peas_plugin_info_get_module_name (info)));
 
 		/* it's a new plugin, see if it wants to be enabled */
 		kf_name = g_strdup_printf ("%s.plugin", peas_plugin_info_get_module_name (info));
@@ -929,7 +987,7 @@ construct_plugins (RBShell *shell)
 		g_key_file_free (keyfile);
 	}
 
-	if (new_plugins != NULL) {
+	if (shell->priv->new_plugins != NULL) {
 		GPtrArray *update;
 		int i;
 
@@ -937,15 +995,19 @@ construct_plugins (RBShell *shell)
 		for (i = 0; i < g_strv_length (seen_plugins); i++) {
 			g_ptr_array_add (update, g_strdup (seen_plugins[i]));
 		}
-		for (i = 0; i < new_plugins->len; i++) {
-			g_ptr_array_add (update, g_strdup (g_ptr_array_index (new_plugins, i)));
+		for (i = 0; i < shell->priv->new_plugins->len; i++) {
+			g_ptr_array_add (update, g_strdup (g_ptr_array_index (shell->priv->new_plugins, i)));
 		}
 
 		g_ptr_array_add (update, NULL);
 		g_settings_set_strv (shell->priv->plugin_settings, "seen-plugins", (const char * const *)update->pdata);
-
-		g_ptr_array_free (new_plugins, TRUE);
 		g_ptr_array_free (update, TRUE);
+
+		/* don't show the new plugins dialog on first start */
+		if (g_strv_length (seen_plugins) == 0) {
+			g_ptr_array_free (shell->priv->new_plugins, TRUE);
+			shell->priv->new_plugins = NULL;
+		}
 	}
 
 	g_strfreev (seen_plugins);
@@ -1751,6 +1813,10 @@ rb_shell_constructed (GObject *object)
 	rb_shell_set_visibility (shell, TRUE, TRUE);
 
 	gdk_notify_startup_complete ();
+
+	if (shell->priv->new_plugins != NULL) {
+		show_new_plugins_dialog (shell);
+	}
 
 	view = rb_source_get_entry_view (RB_SOURCE (shell->priv->library_source));
 	if (view != NULL) {
