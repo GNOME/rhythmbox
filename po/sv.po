@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhythmbox\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rhythmbox/issues/\n"
-"POT-Creation-Date: 2026-07-23 11:05+0000\n"
-"PO-Revision-Date: 2026-07-28 21:13+0200\n"
+"POT-Creation-Date: 2026-10-18 08:15+0000\n"
+"PO-Revision-Date: 2026-10-18 11:28+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: backends/gstreamer/rb-encoder-gst.c:653
 #, c-format
@@ -174,7 +174,7 @@ msgstr ""
 "Rhythmbox är fri programvara, baserad på GTK+ och GStreamer, och är "
 "utökningsbar genom insticksmoduler skrivna i Python eller C."
 
-#: data/org.gnome.Rhythmbox3.metainfo.xml.in:35
+#: data/org.gnome.Rhythmbox3.metainfo.xml.in:34
 msgid "Main Window"
 msgstr "Huvudfönster"
 
@@ -617,7 +617,7 @@ msgstr "Spara spellista"
 msgid "_Cancel"
 msgstr "_Avbryt"
 
-#: data/ui/playlist-save.ui:53 plugins/lyrics/lyrics.py:297
+#: data/ui/playlist-save.ui:53 plugins/lyrics/lyrics.py:302
 #: widgets/rb-dialog.c:140
 msgid "_Save"
 msgstr "_Spara"
@@ -1749,8 +1749,8 @@ msgstr "Länkar"
 msgid "No artist specified."
 msgstr "Ingen artist angiven."
 
-#: plugins/context/LyricsTab.py:54 plugins/lyrics/lyrics.py:336
-#: plugins/lyrics/lyrics.py:421
+#: plugins/context/LyricsTab.py:54 plugins/lyrics/lyrics.py:341
+#: plugins/lyrics/lyrics.py:426
 msgid "Lyrics"
 msgstr "Låttext"
 
@@ -2328,7 +2328,7 @@ msgstr ""
 msgid "Choose lyrics folder..."
 msgstr "Välj låttextmapp…"
 
-#: plugins/lyrics/lyrics.plugin.desktop.in:6 plugins/lyrics/lyrics.py:444
+#: plugins/lyrics/lyrics.plugin.desktop.in:6 plugins/lyrics/lyrics.py:449
 msgid "Song Lyrics"
 msgstr "Låttexter"
 
@@ -2348,20 +2348,20 @@ msgstr "Bläddra…"
 msgid "Lyrics Folder"
 msgstr "Låttextmapp"
 
-#: plugins/lyrics/lyrics.py:170 plugins/lyrics/lyrics.py:247
-#: plugins/lyrics/lyrics.py:257
+#: plugins/lyrics/lyrics.py:170 plugins/lyrics/lyrics.py:252
+#: plugins/lyrics/lyrics.py:262
 msgid "No lyrics found"
 msgstr "Inga låttexter hittades"
 
-#: plugins/lyrics/lyrics.py:302 plugins/lyrics/lyrics.py:315
+#: plugins/lyrics/lyrics.py:307 plugins/lyrics/lyrics.py:320
 msgid "_Edit"
 msgstr "R_edigera"
 
-#: plugins/lyrics/lyrics.py:317
+#: plugins/lyrics/lyrics.py:322
 msgid "_Search again"
 msgstr "_Sök igen"
 
-#: plugins/lyrics/lyrics.py:376
+#: plugins/lyrics/lyrics.py:381
 msgid "Searching for lyrics..."
 msgstr "Söker efter låttext…"
 
@@ -2675,6 +2675,62 @@ msgstr ""
 msgid "Downloading from Magnatune"
 msgstr "Hämtar från Magnatune"
 
+#: plugins/mpdserver/mpdserver-config.ui:19
+msgid "MPD server preferences"
+msgstr "MDP-serverinställningar"
+
+#: plugins/mpdserver/mpdserver-config.ui:37
+#: plugins/webremote/webremote-config.ui:35
+msgid "Listening port:"
+msgstr "Port att lyssna på:"
+
+#: plugins/mpdserver/mpdserver-config.ui:49
+msgid "MPD client password:"
+msgstr "MDP-klientlösenord:"
+
+#: plugins/mpdserver/mpdserver-config.ui:71
+msgid "Listening address:"
+msgstr "Adress att lyssna på:"
+
+#: plugins/mpdserver/mpdserver-config.ui:80
+msgid "Local host only"
+msgstr "Endast lokal värd"
+
+#: plugins/mpdserver/mpdserver-config.ui:94
+msgid "All addresses"
+msgstr "Alla adresser"
+
+#: plugins/mpdserver/mpdserver-config.ui:114
+msgid "Specific address:"
+msgstr "Specifik adress:"
+
+#: plugins/mpdserver/mpdserver-config.ui:149
+msgid ""
+"MPD is not a secure protocol and should only be used on trusted networks."
+msgstr ""
+"MDP är inte ett säkert protokoll och ska bara användas på betrodda nätverk."
+
+#: plugins/mpdserver/mpdserver-config.ui:160
+msgid "Enable MDNS discovery"
+msgstr "Aktivbera MDNS-identifiering"
+
+#: plugins/mpdserver/mpdserver-config.ui:175
+msgid ""
+"Find MPD clients on the <a href=\"https://musicpd.org/clients\">MPD website</"
+"a>"
+msgstr ""
+"Hitta MPD-klienter på <a href=\"https://musicpd.org/clients\">MPD-"
+"webbplatsen</a>"
+
+#: plugins/mpdserver/mpdserver.plugin.desktop.in:6
+#| msgid "Server URL"
+msgid "MPD Server"
+msgstr "MPD-server"
+
+#: plugins/mpdserver/mpdserver.plugin.desktop.in:7
+msgid "Provides access to Rhythmbox through the MPD protocol"
+msgstr "Tillhandahåller åtkomst till Rhythmbox genom MPD-protokollet"
+
 #: plugins/mpris/mpris.plugin.desktop.in:5
 msgid "MPRIS D-Bus interface"
 msgstr "D-Bus-gränssnitt för MPRIS"
@@ -2924,10 +2980,6 @@ msgstr "Lär dig mer om ReplayGain"
 #: plugins/webremote/webremote-config.ui:18
 msgid "Web remote control preferences"
 msgstr "Inställningar för webbfjärrkontroll"
-
-#: plugins/webremote/webremote-config.ui:35
-msgid "Listening port:"
-msgstr "Port att lyssna på:"
 
 #: plugins/webremote/webremote-config.ui:46
 msgid "Passphrase:"
