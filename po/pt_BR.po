@@ -24,23 +24,23 @@
 # Rafael Fontenelle <rafaelff@gnome.org>, 2014-2020.
 # Enrico Nicoletto <hiko@duck.com>, 2008, 2013, 2016, 2020, 2021.
 # Matheus Barbosa <mdpb.matheus@gmail.com>, 2022.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2024-2025.
 # Luiggi R. Cardoso <luiggicardoso@outlook.com>, 2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2024-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: rhythmbox\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rhythmbox/issues/\n"
-"POT-Creation-Date: 2026-06-08 09:12+0000\n"
-"PO-Revision-Date: 2026-06-16 17:30-0300\n"
-"Last-Translator: Luiggi R. Cardoso <luiggicardoso@outlook.com>\n"
+"POT-Creation-Date: 2026-11-21 06:04+0000\n"
+"PO-Revision-Date: 2026-12-06 15:08-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 
 #: backends/gstreamer/rb-encoder-gst.c:653
@@ -172,6 +172,7 @@ msgstr "Reproduza e organize a sua coleção de música"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.Rhythmbox3.metainfo.xml.in:11
+#: data/org.gnome.Rhythmbox3.metainfo.xml.in:13
 msgid "The Rhythmbox developers"
 msgstr "Os desenvolvedores do Rhythmbox"
 
@@ -196,7 +197,7 @@ msgstr ""
 "Rhythmbox é um software livre, baseado no GTK+ e GStreamer, e é extensível "
 "via plug-ins escritos em Python ou C."
 
-#: data/org.gnome.Rhythmbox3.metainfo.xml.in:35
+#: data/org.gnome.Rhythmbox3.metainfo.xml.in:34
 msgid "Main Window"
 msgstr "Janela principal"
 
@@ -458,7 +459,7 @@ msgid "Import"
 msgstr "Importar"
 
 #: data/ui/import-dialog.ui:66 data/ui/podcast-add-dialog.ui:45
-#: plugins/gpodder/gpodder.py:618
+#: plugins/gpodder/gpodder.py:614
 msgid "Close"
 msgstr "Fechar"
 
@@ -638,7 +639,7 @@ msgstr "Salvar lista de reprodução"
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: data/ui/playlist-save.ui:53 plugins/lyrics/lyrics.py:297
+#: data/ui/playlist-save.ui:53 plugins/lyrics/lyrics.py:302
 #: widgets/rb-dialog.c:140
 msgid "_Save"
 msgstr "_Salvar"
@@ -843,17 +844,17 @@ msgid "Albu_m:"
 msgstr "Álbu_m:"
 
 #: data/ui/song-info-multiple.ui:61 data/ui/song-info.ui:165
-#: plugins/audiocd/album-info.ui:30
+#: plugins/audiocd/album-info.ui:31
 msgid "_Artist:"
 msgstr "_Artista:"
 
 #: data/ui/song-info-multiple.ui:75 data/ui/song-info.ui:117
-#: plugins/audiocd/album-info.ui:58 plugins/iradio/station-properties.ui:55
+#: plugins/audiocd/album-info.ui:59 plugins/iradio/station-properties.ui:55
 msgid "_Genre:"
 msgstr "_Gênero:"
 
 #: data/ui/song-info-multiple.ui:132 data/ui/song-info.ui:226
-#: plugins/audiocd/album-info.ui:128
+#: plugins/audiocd/album-info.ui:129
 msgid "_Year:"
 msgstr "_Ano:"
 
@@ -958,9 +959,9 @@ msgstr "Arquivos removidos:"
 
 #: lib/rb-cut-and-paste-code.c:94
 #: plugins/audioscrobbler/audioscrobbler-profile.ui:235
-#: plugins/iradio/rb-station-properties-dialog.c:496 rhythmdb/rhythmdb.c:3862
-#: widgets/rb-entry-view.c:973 widgets/rb-entry-view.c:1604
-#: widgets/rb-entry-view.c:1618 widgets/rb-song-info.c:1554
+#: plugins/iradio/rb-station-properties-dialog.c:496 rhythmdb/rhythmdb.c:3868
+#: widgets/rb-entry-view.c:973 widgets/rb-entry-view.c:1600
+#: widgets/rb-entry-view.c:1614 widgets/rb-song-info.c:1554
 msgid "Never"
 msgstr "Nunca"
 
@@ -1021,21 +1022,21 @@ msgstr "%d de %b de %Y"
 #: plugins/mtpdevice/rb-mtp-source.c:1477
 #: plugins/notification/rb-notification-plugin.c:486
 #: podcast/rb-feed-podcast-properties-dialog.c:335
-#: podcast/rb-podcast-add-dialog.c:654 podcast/rb-podcast-manager.c:1554
-#: podcast/rb-podcast-manager.c:1666 podcast/rb-podcast-properties-dialog.c:636
+#: podcast/rb-podcast-add-dialog.c:654 podcast/rb-podcast-manager.c:1556
+#: podcast/rb-podcast-manager.c:1668 podcast/rb-podcast-properties-dialog.c:636
 #: podcast/rb-podcast-properties-dialog.c:700 podcast/rb-podcast-source.c:770
-#: remote/dbus/rb-client.c:218 remote/dbus/rb-client.c:737
-#: rhythmdb/rhythmdb.c:2095 rhythmdb/rhythmdb.c:2101 rhythmdb/rhythmdb.c:2116
-#: rhythmdb/rhythmdb.c:2156 rhythmdb/rhythmdb-entry-type.c:303
+#: remote/dbus/rb-client.c:218 remote/dbus/rb-client.c:734
+#: rhythmdb/rhythmdb.c:2101 rhythmdb/rhythmdb.c:2107 rhythmdb/rhythmdb.c:2122
+#: rhythmdb/rhythmdb.c:2162 rhythmdb/rhythmdb-entry-type.c:303
 #: rhythmdb/rhythmdb-entry-type.c:381 rhythmdb/rhythmdb-entry-type.c:387
 #: rhythmdb/rhythmdb-entry-type.c:392 rhythmdb/rhythmdb-entry-type.c:403
 #: rhythmdb/rhythmdb-entry-type.c:407 rhythmdb/rhythmdb-metadata-cache.c:309
-#: rhythmdb/rhythmdb-tree.c:1368 rhythmdb/rhythmdb-tree.c:1372
-#: rhythmdb/rhythmdb-tree.c:1376 rhythmdb/rhythmdb-tree.c:1380
+#: rhythmdb/rhythmdb-tree.c:1367 rhythmdb/rhythmdb-tree.c:1371
+#: rhythmdb/rhythmdb-tree.c:1375 rhythmdb/rhythmdb-tree.c:1379
 #: shell/rb-shell-player.c:873 shell/rb-shell-player.c:2718
 #: shell/rb-shell-player.c:2720 widgets/rb-entry-view.c:1025
-#: widgets/rb-entry-view.c:1047 widgets/rb-entry-view.c:1542
-#: widgets/rb-entry-view.c:1555 widgets/rb-entry-view.c:1568
+#: widgets/rb-entry-view.c:1047 widgets/rb-entry-view.c:1538
+#: widgets/rb-entry-view.c:1551 widgets/rb-entry-view.c:1564
 #: widgets/rb-header.c:1282 widgets/rb-header.c:1308 widgets/rb-song-info.c:957
 #: widgets/rb-song-info.c:969 widgets/rb-song-info.c:1243
 #: widgets/rb-song-info.c:1581
@@ -1224,15 +1225,15 @@ msgstr "Selecione nova arte de capa"
 msgid "_Select"
 msgstr "_Selecionar"
 
-#: plugins/audiocd/album-info.ui:16
+#: plugins/audiocd/album-info.ui:17
 msgid "A_lbum:"
 msgstr "Ál_bum:"
 
-#: plugins/audiocd/album-info.ui:44
+#: plugins/audiocd/album-info.ui:45
 msgid "Artist s_ort order:"
 msgstr "_Ordenar artistas por:"
 
-#: plugins/audiocd/album-info.ui:161
+#: plugins/audiocd/album-info.ui:162
 msgid "_Disc:"
 msgstr "_Disco:"
 
@@ -1737,7 +1738,7 @@ msgid "Loading top albums for %s"
 msgstr "Carregando top álbuns de %s"
 
 #: plugins/context/ArtistTab.py:58 plugins/magnatune/magnatune-toolbar.ui:20
-#: sources/rb-library-source.c:125 widgets/rb-entry-view.c:1487
+#: sources/rb-library-source.c:125 widgets/rb-entry-view.c:1483
 #: widgets/rb-library-browser.c:135
 msgid "Artist"
 msgstr "Artista"
@@ -1775,8 +1776,8 @@ msgstr "Links"
 msgid "No artist specified."
 msgstr "Nenhum artista especificado."
 
-#: plugins/context/LyricsTab.py:54 plugins/lyrics/lyrics.py:336
-#: plugins/lyrics/lyrics.py:421
+#: plugins/context/LyricsTab.py:54 plugins/lyrics/lyrics.py:341
+#: plugins/lyrics/lyrics.py:426
 msgid "Lyrics"
 msgstr "Letras de músicas"
 
@@ -1878,15 +1879,15 @@ msgstr "Você pode controlar o Rhythmbox através do seu controle remoto"
 msgid "Disconnect"
 msgstr "Desconectar"
 
-#: plugins/daap/rb-daap-plugin.c:194
+#: plugins/daap/rb-daap-plugin.c:192
 msgid "Connect to DAAP share..."
 msgstr "Conectar a compartilhamento DAAP…"
 
-#: plugins/daap/rb-daap-plugin.c:512
+#: plugins/daap/rb-daap-plugin.c:528
 msgid "New DAAP share"
 msgstr "Novo compartilhamento DAAP"
 
-#: plugins/daap/rb-daap-plugin.c:512
+#: plugins/daap/rb-daap-plugin.c:528
 msgid "Host:port of DAAP share:"
 msgstr "Máquina:porta do compartilhamento DAAP:"
 
@@ -1895,32 +1896,32 @@ msgstr "Máquina:porta do compartilhamento DAAP:"
 msgid "%s's Music"
 msgstr "Músicas de %s"
 
-#: plugins/daap/rb-daap-source.c:476
+#: plugins/daap/rb-daap-source.c:474
 #, c-format
 msgid "The music share '%s' requires a password to connect"
 msgstr "O compartilhamento de músicas “%s” requer uma senha para conectar"
 
-#: plugins/daap/rb-daap-source.c:542
+#: plugins/daap/rb-daap-source.c:540
 msgid "Retrieving songs from music share"
 msgstr "Recuperando músicas do compartilhamento de músicas"
 
-#: plugins/daap/rb-daap-source.c:625
+#: plugins/daap/rb-daap-source.c:622
 msgid "Could not connect to shared music"
 msgstr "Não foi possível conectar ao compartilhamento de músicas"
 
-#: plugins/daap/rb-daap-source.c:692
+#: plugins/daap/rb-daap-source.c:689
 msgid "Connecting to music share"
 msgstr "Conectando ao compartilhamento de músicas"
 
-#: plugins/daap/rb-dacp-pairing-page.c:389
+#: plugins/daap/rb-dacp-pairing-page.c:382
 msgid "Connecting..."
 msgstr "Conectando…"
 
-#: plugins/daap/rb-dacp-pairing-page.c:391
+#: plugins/daap/rb-dacp-pairing-page.c:384
 msgid "Could not pair with this Remote."
 msgstr "Não foi possível parear com este controle remoto."
 
-#: plugins/daap/rb-dacp-pairing-page.c:609
+#: plugins/daap/rb-dacp-pairing-page.c:602
 msgid "Remotes"
 msgstr "Controle Remotos"
 
@@ -2037,16 +2038,16 @@ msgstr "Sincronizar agora"
 msgid "Preferences"
 msgstr "Preferências"
 
-#: plugins/gpodder/gpodder.py:656
+#: plugins/gpodder/gpodder.py:652
 msgid "Login successful"
 msgstr "Início de sessão foi bem sucedido"
 
-#: plugins/gpodder/gpodder.py:658 plugins/magnatune/MagnatuneSource.py:408
-#: widgets/rb-entry-view.c:1669
+#: plugins/gpodder/gpodder.py:654 plugins/magnatune/MagnatuneSource.py:408
+#: widgets/rb-entry-view.c:1665
 msgid "Error"
 msgstr "Erro"
 
-#: plugins/gpodder/gpodder.py:660
+#: plugins/gpodder/gpodder.py:656
 msgid "Login failed"
 msgstr "Início de sessão falhou"
 
@@ -2265,7 +2266,7 @@ msgstr "Suporte para serviços de transmissão via Internet"
 msgid "Remove"
 msgstr "Remover"
 
-#: plugins/iradio/rb-iradio-source.c:332 widgets/rb-entry-view.c:1517
+#: plugins/iradio/rb-iradio-source.c:332 widgets/rb-entry-view.c:1513
 #: widgets/rb-library-browser.c:134
 msgid "Genre"
 msgstr "Gênero"
@@ -2358,7 +2359,7 @@ msgstr ""
 msgid "Choose lyrics folder..."
 msgstr "Escolher pasta de letras de músicas…"
 
-#: plugins/lyrics/lyrics.plugin.desktop.in:6 plugins/lyrics/lyrics.py:444
+#: plugins/lyrics/lyrics.plugin.desktop.in:6 plugins/lyrics/lyrics.py:449
 msgid "Song Lyrics"
 msgstr "Letras de músicas"
 
@@ -2378,20 +2379,20 @@ msgstr "Navegar…"
 msgid "Lyrics Folder"
 msgstr "Pasta de letras de músicas"
 
-#: plugins/lyrics/lyrics.py:170 plugins/lyrics/lyrics.py:247
-#: plugins/lyrics/lyrics.py:257
+#: plugins/lyrics/lyrics.py:170 plugins/lyrics/lyrics.py:252
+#: plugins/lyrics/lyrics.py:262
 msgid "No lyrics found"
 msgstr "Nenhuma letra de música localizada"
 
-#: plugins/lyrics/lyrics.py:302 plugins/lyrics/lyrics.py:315
+#: plugins/lyrics/lyrics.py:307 plugins/lyrics/lyrics.py:320
 msgid "_Edit"
 msgstr "_Editar"
 
-#: plugins/lyrics/lyrics.py:317
+#: plugins/lyrics/lyrics.py:322
 msgid "_Search again"
 msgstr "Pe_squisar novamente"
 
-#: plugins/lyrics/lyrics.py:376
+#: plugins/lyrics/lyrics.py:381
 msgid "Searching for lyrics..."
 msgstr "Procurando letras de músicas…"
 
@@ -2706,6 +2707,61 @@ msgstr ""
 msgid "Downloading from Magnatune"
 msgstr "Baixando do Magnatune"
 
+#: plugins/mpdserver/mpdserver-config.ui:19
+msgid "MPD server preferences"
+msgstr "Preferências do servidor MPD"
+
+#: plugins/mpdserver/mpdserver-config.ui:37
+#: plugins/webremote/webremote-config.ui:35
+msgid "Listening port:"
+msgstr "Ouvindo porta:"
+
+#: plugins/mpdserver/mpdserver-config.ui:49
+msgid "MPD client password:"
+msgstr "Senha do cliente MPD:"
+
+#: plugins/mpdserver/mpdserver-config.ui:71
+msgid "Listening address:"
+msgstr "Ouvindo endereço:"
+
+#: plugins/mpdserver/mpdserver-config.ui:80
+msgid "Local host only"
+msgstr "Hospedeiro local apenas"
+
+#: plugins/mpdserver/mpdserver-config.ui:94
+msgid "All addresses"
+msgstr "Todos os endereços"
+
+#: plugins/mpdserver/mpdserver-config.ui:114
+msgid "Specific address:"
+msgstr "Endereço específico:"
+
+#: plugins/mpdserver/mpdserver-config.ui:149
+msgid ""
+"MPD is not a secure protocol and should only be used on trusted networks."
+msgstr ""
+"O MPD não é um protocolo seguro e deve ser usado apenas em redes confiáveis."
+
+#: plugins/mpdserver/mpdserver-config.ui:160
+msgid "Enable MDNS discovery"
+msgstr "Ativando a descoberta MDNS"
+
+#: plugins/mpdserver/mpdserver-config.ui:175
+msgid ""
+"Find MPD clients on the <a href=\"https://musicpd.org/clients\">MPD website</"
+"a>"
+msgstr ""
+"Encontre clientes MPD no <a href=\"https://musicpd.org/clients\">MPD "
+"website</a>"
+
+#: plugins/mpdserver/mpdserver.plugin.desktop.in:6
+msgid "MPD Server"
+msgstr "Servidor MPD"
+
+#: plugins/mpdserver/mpdserver.plugin.desktop.in:7
+msgid "Provides access to Rhythmbox through the MPD protocol"
+msgstr "Provê acesso ao Rhythmbox através do protocolo MPD"
+
 #: plugins/mpris/mpris.plugin.desktop.in:5
 msgid "MPRIS D-Bus interface"
 msgstr "Interface D-Bus MPRIS"
@@ -2820,7 +2876,7 @@ msgstr ""
 "Evitar que o Gerenciador de energia suspenda a máquina durante a reprodução"
 
 #: plugins/power-manager/rb-power-manager-plugin.c:93
-#: remote/dbus/rb-client.c:823 remote/dbus/rb-client.c:913
+#: remote/dbus/rb-client.c:820 remote/dbus/rb-client.c:910
 #, c-format
 msgid "Playing"
 msgstr "Reproduzindo"
@@ -2957,10 +3013,6 @@ msgstr "Saiba mais sobre o ReplayGain"
 msgid "Web remote control preferences"
 msgstr "Preferências de controle remoto web"
 
-#: plugins/webremote/webremote-config.ui:35
-msgid "Listening port:"
-msgstr "Ouvindo porta:"
-
 #: plugins/webremote/webremote-config.ui:46
 msgid "Passphrase:"
 msgstr "Frase secreta:"
@@ -2998,7 +3050,7 @@ msgstr ""
 "Não foi possível pesquisar por podcasts. Verifique sua conexão de rede."
 
 #: podcast/rb-podcast-add-dialog.c:794 sources/rb-library-source.c:134
-#: widgets/rb-entry-view.c:1477
+#: widgets/rb-entry-view.c:1473
 msgid "Title"
 msgstr "Título"
 
@@ -3358,69 +3410,69 @@ msgstr "h/? – Ajuda"
 msgid "q - Quit"
 msgstr "q – Sair"
 
-#: remote/dbus/rb-client.c:549 remote/dbus/rb-client.c:575
-#: remote/dbus/rb-client.c:800 remote/dbus/rb-client.c:884
+#: remote/dbus/rb-client.c:546 remote/dbus/rb-client.c:572
+#: remote/dbus/rb-client.c:797 remote/dbus/rb-client.c:881
 #, c-format
 msgid "Not playing"
 msgstr "Nenhuma reprodução"
 
 #. Translators: title by artist from album
-#: remote/dbus/rb-client.c:750
+#: remote/dbus/rb-client.c:747
 msgid "%tt by %ta from %at"
 msgstr "%tt por %ta de %at"
 
 #. Translators: title by artist
-#: remote/dbus/rb-client.c:753
+#: remote/dbus/rb-client.c:750
 msgid "%tt by %ta"
 msgstr "%tt por %ta"
 
 #. Translators: title from album
-#: remote/dbus/rb-client.c:756
+#: remote/dbus/rb-client.c:753
 msgid "%tt from %ta"
 msgstr "%tt de %ta"
 
 #. Translators: %te is replaced with elapsed time, %td is replaced with track duration
-#: remote/dbus/rb-client.c:767
+#: remote/dbus/rb-client.c:764
 msgid "[%te of %td]"
 msgstr "[%te de %td]"
 
-#: remote/dbus/rb-client.c:823 remote/dbus/rb-client.c:915
+#: remote/dbus/rb-client.c:820 remote/dbus/rb-client.c:912
 #, c-format
 msgid "Paused"
 msgstr "Pausado"
 
-#: remote/dbus/rb-client.c:867
+#: remote/dbus/rb-client.c:864
 #, c-format
 msgid "Seeked to %s"
 msgstr "Avançado para %s"
 
-#: remote/dbus/rb-client.c:901
+#: remote/dbus/rb-client.c:898
 #, c-format
 msgid "Now playing: %s %s"
 msgstr "Reproduzindo agora: %s %s"
 
-#: remote/dbus/rb-client.c:917
+#: remote/dbus/rb-client.c:914
 #, c-format
 msgid "Unknown playback state: %s"
 msgstr "Estado de reprodução desconhecido: %s"
 
-#: remote/dbus/rb-client.c:927
+#: remote/dbus/rb-client.c:924
 #, c-format
 msgid "Volume is now %.02f"
 msgstr "Volume agora é %.02f"
 
 #. should print this before dbus setup, really
-#: remote/dbus/rb-client.c:965
+#: remote/dbus/rb-client.c:962
 #, c-format
 msgid "Press 'h' for help."
 msgstr "Pressione “h” para ajuda."
 
-#: remote/dbus/rb-client.c:1411
+#: remote/dbus/rb-client.c:1408
 #, c-format
 msgid "Playback volume is %f.\n"
 msgstr "Volume de reprodução é %f.\n"
 
-#: rhythmdb/rhythmdb.c:796
+#: rhythmdb/rhythmdb.c:798
 #, c-format
 msgid "Couldn't access %s: %s"
 msgstr "Não foi possível acessar %s: %s"
@@ -3430,7 +3482,7 @@ msgstr "Não foi possível acessar %s: %s"
 #. * a local artist name if desired.  Ensure the album name
 #. * and song title are also replaced in this case.
 #.
-#: rhythmdb/rhythmdb.c:1845
+#: rhythmdb/rhythmdb.c:1851
 msgid "The Beatles"
 msgstr "Os Beatles"
 
@@ -3438,7 +3490,7 @@ msgstr "Os Beatles"
 #. * example artist name is localised, this should be replaced
 #. * with the name of an album by that artist.
 #.
-#: rhythmdb/rhythmdb.c:1851
+#: rhythmdb/rhythmdb.c:1857
 msgid "Help!"
 msgstr "Help!"
 
@@ -3446,48 +3498,48 @@ msgstr "Help!"
 #. * artist and album names are localised, this should be replaced
 #. * with the name of the seventh song from the localised album.
 #.
-#: rhythmdb/rhythmdb.c:1857
+#: rhythmdb/rhythmdb.c:1863
 msgid "Ticket To Ride"
 msgstr "Ticket To Ride"
 
 #. Translators: the parameter here is a list of GStreamer plugins.
 #. * The plugin names are already translated.
 #.
-#: rhythmdb/rhythmdb.c:2409
+#: rhythmdb/rhythmdb.c:2415
 #, c-format
 msgid "Additional GStreamer plugins are required to play this file: %s"
 msgstr ""
 "Plug-ins adicionais para o GStreamer são necessários para reproduzir este "
 "arquivo: %s"
 
-#: rhythmdb/rhythmdb.c:2441
+#: rhythmdb/rhythmdb.c:2447
 msgid "invalid unicode in error message"
 msgstr "unicode inválido na mensagem de erro"
 
-#: rhythmdb/rhythmdb.c:2564
+#: rhythmdb/rhythmdb.c:2570
 #, c-format
 msgid "Empty file"
 msgstr "Arquivo vazio"
 
-#: rhythmdb/rhythmdb.c:3273
+#: rhythmdb/rhythmdb.c:3279
 msgid "Could not load the music database:"
 msgstr "Não foi possível carregar o banco de dados de músicas:"
 
-#: rhythmdb/rhythmdb.c:4716
+#: rhythmdb/rhythmdb.c:4731
 #, c-format
 msgid "%ld minute"
 msgid_plural "%ld minutes"
 msgstr[0] "%ld minuto"
 msgstr[1] "%ld minutos"
 
-#: rhythmdb/rhythmdb.c:4717
+#: rhythmdb/rhythmdb.c:4732
 #, c-format
 msgid "%ld hour"
 msgid_plural "%ld hours"
 msgstr[0] "%ld hora"
 msgstr[1] "%ld horas"
 
-#: rhythmdb/rhythmdb.c:4718
+#: rhythmdb/rhythmdb.c:4733
 #, c-format
 msgid "%ld day"
 msgid_plural "%ld days"
@@ -3495,7 +3547,7 @@ msgstr[0] "%ld dia"
 msgstr[1] "%ld dias"
 
 #. Translators: the format is "X days, X hours and X minutes"
-#: rhythmdb/rhythmdb.c:4724
+#: rhythmdb/rhythmdb.c:4739
 #, c-format
 msgid "%s, %s and %s"
 msgstr "%s, %s e %s"
@@ -3503,7 +3555,7 @@ msgstr "%s, %s e %s"
 #. Translators: the format is "X days and X hours"
 #. Translators: the format is "X days and X minutes"
 #. Translators: the format is "X hours and X minutes"
-#: rhythmdb/rhythmdb.c:4730 rhythmdb/rhythmdb.c:4738 rhythmdb/rhythmdb.c:4749
+#: rhythmdb/rhythmdb.c:4745 rhythmdb/rhythmdb.c:4753 rhythmdb/rhythmdb.c:4764
 #, c-format
 msgid "%s and %s"
 msgstr "%s e %s"
@@ -3512,7 +3564,7 @@ msgstr "%s e %s"
 msgid "Scanning"
 msgstr "Varrendo"
 
-#: rhythmdb/rhythmdb-import-job.c:712 shell/rb-track-transfer-batch.c:990
+#: rhythmdb/rhythmdb-import-job.c:712 shell/rb-track-transfer-batch.c:994
 #, c-format
 msgid "%d of %d"
 msgstr "%d de %d"
@@ -3521,7 +3573,7 @@ msgstr "%d de %d"
 msgid "All"
 msgstr "Todos"
 
-#: rhythmdb/rhythmdb-tree.c:414
+#: rhythmdb/rhythmdb-tree.c:413
 #, c-format
 msgid ""
 "The database was created by a later version of Rhythmbox.  This version of "
@@ -3583,7 +3635,8 @@ msgstr ""
 "Henrique P. Machado <hpmachado@gnome.org>\n"
 "Antonio Fernandes C. Neto <fernandesn@gnome.org>\n"
 "Rafael Fontenelle <rafaelff@gnome.org>\n"
-"Luiggi R. Cardoso <luiggicardoso@outlook.com>"
+"Luiggi R. Cardoso <luiggicardoso@outlook.com>\n"
+"Juliano de Souza Camargo <julianosc@pm.me>"
 
 #: shell/rb-application.c:169
 msgid ""
@@ -4061,7 +4114,7 @@ msgstr "Artista/Álbum"
 msgid "Artist - Album"
 msgstr "Artista – Álbum"
 
-#: sources/rb-library-source.c:124 widgets/rb-entry-view.c:1507
+#: sources/rb-library-source.c:124 widgets/rb-entry-view.c:1503
 #: widgets/rb-library-browser.c:136
 msgid "Album"
 msgstr "Álbum"
@@ -4099,20 +4152,20 @@ msgstr "Escolher o local da biblioteca"
 msgid "Multiple locations set"
 msgstr "Múltiplos locais definidos"
 
-#: sources/rb-library-source.c:1044
+#: sources/rb-library-source.c:1041
 msgid "Example Path:"
 msgstr "Exemplo de caminho:"
 
-#: sources/rb-library-source.c:1198 sources/rb-library-source.c:1202
+#: sources/rb-library-source.c:1195 sources/rb-library-source.c:1199
 #: sources/rb-transfer-target.c:234
 msgid "Error transferring track"
 msgstr "Erro ao transferir faixa"
 
-#: sources/rb-library-source.c:1284
+#: sources/rb-library-source.c:1281
 msgid "Copying tracks to the library"
 msgstr "Copiando faixas para a biblioteca"
 
-#: sources/rb-library-source.c:1358
+#: sources/rb-library-source.c:1355
 msgid "Adding tracks to the library"
 msgstr "Adicionando faixas para a biblioteca"
 
@@ -4271,72 +4324,72 @@ msgstr "Taxa de bits variável com restrição"
 msgid "Default settings"
 msgstr "Configurações padrão"
 
-#: widgets/rb-entry-view.c:1045 widgets/rb-entry-view.c:1569
+#: widgets/rb-entry-view.c:1045 widgets/rb-entry-view.c:1565
 #: widgets/rb-song-info.c:1241
 msgid "Lossless"
 msgstr "Sem perdas"
 
-#: widgets/rb-entry-view.c:1466
+#: widgets/rb-entry-view.c:1462
 msgid "Track"
 msgstr "Faixa"
 
-#: widgets/rb-entry-view.c:1497
+#: widgets/rb-entry-view.c:1493
 msgid "Composer"
 msgstr "Compositor"
 
-#: widgets/rb-entry-view.c:1527
+#: widgets/rb-entry-view.c:1523
 msgid "Comment"
 msgstr "Comentário"
 
-#: widgets/rb-entry-view.c:1538
+#: widgets/rb-entry-view.c:1534
 msgid "Time"
 msgstr "Duração"
 
-#: widgets/rb-entry-view.c:1551
+#: widgets/rb-entry-view.c:1547
 msgid "Year"
 msgstr "Ano"
 
-#: widgets/rb-entry-view.c:1564
+#: widgets/rb-entry-view.c:1560
 msgid "Quality"
 msgstr "Qualidade"
 
-#: widgets/rb-entry-view.c:1567
+#: widgets/rb-entry-view.c:1563
 msgid "000 kbps"
 msgstr "000 kbps"
 
-#: widgets/rb-entry-view.c:1578
+#: widgets/rb-entry-view.c:1574
 msgid "Rating"
 msgstr "Avaliação"
 
-#: widgets/rb-entry-view.c:1601
+#: widgets/rb-entry-view.c:1597
 msgid "Play Count"
 msgstr "Reproduções"
 
-#: widgets/rb-entry-view.c:1614
+#: widgets/rb-entry-view.c:1610
 msgid "Last Played"
 msgstr "Última reprodução"
 
-#: widgets/rb-entry-view.c:1627
+#: widgets/rb-entry-view.c:1623
 msgid "Date Added"
 msgstr "Data de inclusão"
 
-#: widgets/rb-entry-view.c:1639
+#: widgets/rb-entry-view.c:1635
 msgid "Last Seen"
 msgstr "Visto por último"
 
-#: widgets/rb-entry-view.c:1650
+#: widgets/rb-entry-view.c:1646
 msgid "Location"
 msgstr "Localização"
 
-#: widgets/rb-entry-view.c:1660
+#: widgets/rb-entry-view.c:1656
 msgid "BPM"
 msgstr "BPM"
 
-#: widgets/rb-entry-view.c:1948
+#: widgets/rb-entry-view.c:1944
 msgid "Now Playing"
 msgstr "Reproduzindo"
 
-#: widgets/rb-entry-view.c:2013
+#: widgets/rb-entry-view.c:2009
 msgid "Playback Error"
 msgstr "Erro de reprodução"
 
