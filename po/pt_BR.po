@@ -31,8 +31,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhythmbox\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rhythmbox/issues/\n"
-"POT-Creation-Date: 2026-11-21 06:04+0000\n"
-"PO-Revision-Date: 2026-12-06 15:08-0300\n"
+"POT-Creation-Date: 2026-12-13 04:48+0000\n"
+"PO-Revision-Date: 2026-12-13 09:10-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -141,7 +141,7 @@ msgstr "Minhas preferidas"
 #: data/org.gnome.Rhythmbox3.desktop.in:2
 #: data/org.gnome.Rhythmbox3.device.desktop.in:2
 #: data/org.gnome.Rhythmbox3.metainfo.xml.in:8 shell/main.c:72
-#: shell/rb-shell.c:512 shell/rb-shell.c:2397
+#: shell/rb-shell.c:513 shell/rb-shell.c:2463
 msgid "Rhythmbox"
 msgstr "Rhythmbox"
 
@@ -458,8 +458,8 @@ msgstr "Selecione um local contendo músicas para adicionar à sua biblioteca:"
 msgid "Import"
 msgstr "Importar"
 
-#: data/ui/import-dialog.ui:66 data/ui/podcast-add-dialog.ui:45
-#: plugins/gpodder/gpodder.py:614
+#: data/ui/import-dialog.ui:66 data/ui/new-plugins-dialog.ui:25
+#: data/ui/podcast-add-dialog.ui:45 plugins/gpodder/gpodder.py:614
 msgid "Close"
 msgstr "Fechar"
 
@@ -588,6 +588,17 @@ msgstr "Sincronizar"
 #: data/ui/missing-files-popup.ui:10
 msgid "_Properties"
 msgstr "_Propriedades"
+
+#: data/ui/new-plugins-dialog.ui:52
+msgid ""
+"These plugins have been installed since the last time you started "
+"Rhythmbox.\n"
+"You can find the full list in the Plugins tab of the Preferences window."
+msgstr ""
+"Estes plugins foram instalados desde a última vez em que iniciou o "
+"Rhythmbox\n"
+"Você pode encontrar a lista completa na aba de plugins na janela de "
+"preferências."
 
 #: data/ui/playback-prefs.ui:28
 msgid "Player Backend"
@@ -3284,7 +3295,7 @@ msgstr "Pausar a reprodução se estiver em execução"
 msgid "Toggle play/pause mode"
 msgstr "Alternar entre os modos reproduzir e pausar"
 
-#: remote/dbus/rb-client.c:110 shell/rb-shell.c:2303
+#: remote/dbus/rb-client.c:110 shell/rb-shell.c:2369
 msgid "Stop playback"
 msgstr "Parar a reprodução"
 
@@ -3803,45 +3814,45 @@ msgstr "Lista de reprodução desconhecida: %s"
 msgid "Playlist %s is an automatic playlist"
 msgstr "A lista de reprodução %s é uma lista automática"
 
-#: shell/rb-shell.c:2051
+#: shell/rb-shell.c:2117
 msgid "Error while saving song information"
 msgstr "Erro ao salvar as informações da música"
 
-#: shell/rb-shell.c:2300
+#: shell/rb-shell.c:2366
 msgid "Pause playback"
 msgstr "Pausar a reprodução"
 
-#: shell/rb-shell.c:2307
+#: shell/rb-shell.c:2373
 msgid "Start playback"
 msgstr "Iniciar a reprodução"
 
 #. Translators: %s is the song name
-#: shell/rb-shell.c:2417
+#: shell/rb-shell.c:2483
 #, c-format
 msgid "%s (Paused)"
 msgstr "%s (Pausado)"
 
-#: shell/rb-shell.c:2748 sources/rb-play-queue-source.c:673
+#: shell/rb-shell.c:2814 sources/rb-play-queue-source.c:673
 #, c-format
 msgid "No registered source can handle URI %s"
 msgstr "Nenhuma fonte registrada pode lidar com o URI %s"
 
-#: shell/rb-shell.c:3072
+#: shell/rb-shell.c:3138
 #, c-format
 msgid "No registered source matches URI %s"
 msgstr "Nenhuma fonte registrada corresponde ao URI %s"
 
-#: shell/rb-shell.c:3105 shell/rb-shell.c:3148
+#: shell/rb-shell.c:3171 shell/rb-shell.c:3214
 #, c-format
 msgid "Unknown song URI: %s"
 msgstr "URI de música desconhecido: %s"
 
-#: shell/rb-shell.c:3157
+#: shell/rb-shell.c:3223
 #, c-format
 msgid "Unknown property %s"
 msgstr "Propriedade %s desconhecida"
 
-#: shell/rb-shell.c:3171
+#: shell/rb-shell.c:3237
 #, c-format
 msgid "Invalid property type %s for property %s"
 msgstr "Tipo de propriedade %s inválida para a propriedade %s"
