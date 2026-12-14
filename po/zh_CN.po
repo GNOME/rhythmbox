@@ -20,8 +20,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhythmbox master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rhythmbox/issues/\n"
-"POT-Creation-Date: 2026-10-18 08:15+0000\n"
-"PO-Revision-Date: 2026-10-19 08:19+0800\n"
+"POT-Creation-Date: 2026-12-13 04:48+0000\n"
+"PO-Revision-Date: 2026-12-14 09:14+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -130,7 +130,7 @@ msgstr "评级最高"
 #: data/org.gnome.Rhythmbox3.desktop.in:2
 #: data/org.gnome.Rhythmbox3.device.desktop.in:2
 #: data/org.gnome.Rhythmbox3.metainfo.xml.in:8 shell/main.c:72
-#: shell/rb-shell.c:512 shell/rb-shell.c:2397
+#: shell/rb-shell.c:513 shell/rb-shell.c:2463
 msgid "Rhythmbox"
 msgstr "Rhythmbox"
 
@@ -445,8 +445,8 @@ msgstr "选择要添加到库的音乐的位置："
 msgid "Import"
 msgstr "导入"
 
-#: data/ui/import-dialog.ui:66 data/ui/podcast-add-dialog.ui:45
-#: plugins/gpodder/gpodder.py:614
+#: data/ui/import-dialog.ui:66 data/ui/new-plugins-dialog.ui:25
+#: data/ui/podcast-add-dialog.ui:45 plugins/gpodder/gpodder.py:614
 msgid "Close"
 msgstr "关闭"
 
@@ -575,6 +575,15 @@ msgstr "同步"
 #: data/ui/missing-files-popup.ui:10
 msgid "_Properties"
 msgstr "属性(_P)"
+
+#: data/ui/new-plugins-dialog.ui:52
+msgid ""
+"These plugins have been installed since the last time you started "
+"Rhythmbox.\n"
+"You can find the full list in the Plugins tab of the Preferences window."
+msgstr ""
+"这些插件已在上次启动 Rhythmbox 后安装。\n"
+"您可在首选项窗口的插件标签页中找到完整列表。"
 
 #: data/ui/playback-prefs.ui:28
 msgid "Player Backend"
@@ -830,17 +839,17 @@ msgid "Albu_m:"
 msgstr "专辑(_M)："
 
 #: data/ui/song-info-multiple.ui:61 data/ui/song-info.ui:165
-#: plugins/audiocd/album-info.ui:30
+#: plugins/audiocd/album-info.ui:31
 msgid "_Artist:"
 msgstr "艺人(_A)："
 
 #: data/ui/song-info-multiple.ui:75 data/ui/song-info.ui:117
-#: plugins/audiocd/album-info.ui:58 plugins/iradio/station-properties.ui:55
+#: plugins/audiocd/album-info.ui:59 plugins/iradio/station-properties.ui:55
 msgid "_Genre:"
 msgstr "流派(_G)："
 
 #: data/ui/song-info-multiple.ui:132 data/ui/song-info.ui:226
-#: plugins/audiocd/album-info.ui:128
+#: plugins/audiocd/album-info.ui:129
 msgid "_Year:"
 msgstr "年份(_Y)："
 
@@ -946,8 +955,8 @@ msgstr "已删除文件："
 #: lib/rb-cut-and-paste-code.c:94
 #: plugins/audioscrobbler/audioscrobbler-profile.ui:235
 #: plugins/iradio/rb-station-properties-dialog.c:496 rhythmdb/rhythmdb.c:3868
-#: widgets/rb-entry-view.c:973 widgets/rb-entry-view.c:1604
-#: widgets/rb-entry-view.c:1618 widgets/rb-song-info.c:1554
+#: widgets/rb-entry-view.c:973 widgets/rb-entry-view.c:1600
+#: widgets/rb-entry-view.c:1614 widgets/rb-song-info.c:1554
 msgid "Never"
 msgstr "从不"
 
@@ -1008,21 +1017,21 @@ msgstr "%Y年%-m月%-d日"
 #: plugins/mtpdevice/rb-mtp-source.c:1477
 #: plugins/notification/rb-notification-plugin.c:486
 #: podcast/rb-feed-podcast-properties-dialog.c:335
-#: podcast/rb-podcast-add-dialog.c:654 podcast/rb-podcast-manager.c:1554
-#: podcast/rb-podcast-manager.c:1666 podcast/rb-podcast-properties-dialog.c:636
+#: podcast/rb-podcast-add-dialog.c:654 podcast/rb-podcast-manager.c:1556
+#: podcast/rb-podcast-manager.c:1668 podcast/rb-podcast-properties-dialog.c:636
 #: podcast/rb-podcast-properties-dialog.c:700 podcast/rb-podcast-source.c:770
-#: remote/dbus/rb-client.c:218 remote/dbus/rb-client.c:737
+#: remote/dbus/rb-client.c:218 remote/dbus/rb-client.c:734
 #: rhythmdb/rhythmdb.c:2101 rhythmdb/rhythmdb.c:2107 rhythmdb/rhythmdb.c:2122
 #: rhythmdb/rhythmdb.c:2162 rhythmdb/rhythmdb-entry-type.c:303
 #: rhythmdb/rhythmdb-entry-type.c:381 rhythmdb/rhythmdb-entry-type.c:387
 #: rhythmdb/rhythmdb-entry-type.c:392 rhythmdb/rhythmdb-entry-type.c:403
 #: rhythmdb/rhythmdb-entry-type.c:407 rhythmdb/rhythmdb-metadata-cache.c:309
-#: rhythmdb/rhythmdb-tree.c:1368 rhythmdb/rhythmdb-tree.c:1372
-#: rhythmdb/rhythmdb-tree.c:1376 rhythmdb/rhythmdb-tree.c:1380
+#: rhythmdb/rhythmdb-tree.c:1367 rhythmdb/rhythmdb-tree.c:1371
+#: rhythmdb/rhythmdb-tree.c:1375 rhythmdb/rhythmdb-tree.c:1379
 #: shell/rb-shell-player.c:873 shell/rb-shell-player.c:2718
 #: shell/rb-shell-player.c:2720 widgets/rb-entry-view.c:1025
-#: widgets/rb-entry-view.c:1047 widgets/rb-entry-view.c:1542
-#: widgets/rb-entry-view.c:1555 widgets/rb-entry-view.c:1568
+#: widgets/rb-entry-view.c:1047 widgets/rb-entry-view.c:1538
+#: widgets/rb-entry-view.c:1551 widgets/rb-entry-view.c:1564
 #: widgets/rb-header.c:1282 widgets/rb-header.c:1308 widgets/rb-song-info.c:957
 #: widgets/rb-song-info.c:969 widgets/rb-song-info.c:1243
 #: widgets/rb-song-info.c:1581
@@ -1201,15 +1210,15 @@ msgstr "选择新的专辑封面"
 msgid "_Select"
 msgstr "选择(_S)"
 
-#: plugins/audiocd/album-info.ui:16
+#: plugins/audiocd/album-info.ui:17
 msgid "A_lbum:"
 msgstr "专辑(_L)："
 
-#: plugins/audiocd/album-info.ui:44
+#: plugins/audiocd/album-info.ui:45
 msgid "Artist s_ort order:"
 msgstr "按艺人排序(_O)："
 
-#: plugins/audiocd/album-info.ui:161
+#: plugins/audiocd/album-info.ui:162
 msgid "_Disc:"
 msgstr "盘片(_D)："
 
@@ -1708,7 +1717,7 @@ msgid "Loading top albums for %s"
 msgstr "正在加载 %s 的最热专辑"
 
 #: plugins/context/ArtistTab.py:58 plugins/magnatune/magnatune-toolbar.ui:20
-#: sources/rb-library-source.c:125 widgets/rb-entry-view.c:1487
+#: sources/rb-library-source.c:125 widgets/rb-entry-view.c:1483
 #: widgets/rb-library-browser.c:135
 msgid "Artist"
 msgstr "艺人"
@@ -1845,15 +1854,15 @@ msgstr "您现在可以通过远程主机控制 Rhythmbox 了"
 msgid "Disconnect"
 msgstr "断开连接"
 
-#: plugins/daap/rb-daap-plugin.c:194
+#: plugins/daap/rb-daap-plugin.c:192
 msgid "Connect to DAAP share..."
 msgstr "连接到 DAAP 共享…"
 
-#: plugins/daap/rb-daap-plugin.c:512
+#: plugins/daap/rb-daap-plugin.c:528
 msgid "New DAAP share"
 msgstr "新建 DAAP 共享"
 
-#: plugins/daap/rb-daap-plugin.c:512
+#: plugins/daap/rb-daap-plugin.c:528
 msgid "Host:port of DAAP share:"
 msgstr "DAAP 分享的主机:端口："
 
@@ -1862,32 +1871,32 @@ msgstr "DAAP 分享的主机:端口："
 msgid "%s's Music"
 msgstr "%s 的音乐"
 
-#: plugins/daap/rb-daap-source.c:476
+#: plugins/daap/rb-daap-source.c:474
 #, c-format
 msgid "The music share '%s' requires a password to connect"
 msgstr "音乐共享“%s”需要口令才能连接"
 
-#: plugins/daap/rb-daap-source.c:542
+#: plugins/daap/rb-daap-source.c:540
 msgid "Retrieving songs from music share"
 msgstr "正在从音乐共享中获取曲目"
 
-#: plugins/daap/rb-daap-source.c:625
+#: plugins/daap/rb-daap-source.c:622
 msgid "Could not connect to shared music"
 msgstr "无法连接到共享的音乐"
 
-#: plugins/daap/rb-daap-source.c:692
+#: plugins/daap/rb-daap-source.c:689
 msgid "Connecting to music share"
 msgstr "正在连接到音乐共享"
 
-#: plugins/daap/rb-dacp-pairing-page.c:389
+#: plugins/daap/rb-dacp-pairing-page.c:382
 msgid "Connecting..."
 msgstr "正在连接…"
 
-#: plugins/daap/rb-dacp-pairing-page.c:391
+#: plugins/daap/rb-dacp-pairing-page.c:384
 msgid "Could not pair with this Remote."
 msgstr "无法与此远程主机配对。"
 
-#: plugins/daap/rb-dacp-pairing-page.c:609
+#: plugins/daap/rb-dacp-pairing-page.c:602
 msgid "Remotes"
 msgstr "远程主机"
 
@@ -2008,7 +2017,7 @@ msgid "Login successful"
 msgstr "登录成功"
 
 #: plugins/gpodder/gpodder.py:654 plugins/magnatune/MagnatuneSource.py:408
-#: widgets/rb-entry-view.c:1669
+#: widgets/rb-entry-view.c:1665
 msgid "Error"
 msgstr "错误"
 
@@ -2218,7 +2227,7 @@ msgstr "支持 Internet 上传送的广播服务"
 msgid "Remove"
 msgstr "删除"
 
-#: plugins/iradio/rb-iradio-source.c:332 widgets/rb-entry-view.c:1517
+#: plugins/iradio/rb-iradio-source.c:332 widgets/rb-entry-view.c:1513
 #: widgets/rb-library-browser.c:134
 msgid "Genre"
 msgstr "流派"
@@ -2810,7 +2819,7 @@ msgid "Inhibit Power Manager from suspending the machine while playing"
 msgstr "播放期间禁止电源管理器挂起机器"
 
 #: plugins/power-manager/rb-power-manager-plugin.c:93
-#: remote/dbus/rb-client.c:823 remote/dbus/rb-client.c:913
+#: remote/dbus/rb-client.c:820 remote/dbus/rb-client.c:910
 #, c-format
 msgid "Playing"
 msgstr "播放中"
@@ -2974,7 +2983,7 @@ msgid "Unable to search for podcasts. Check your network connection."
 msgstr "无法搜索播客。请检查您的网络连接。"
 
 #: podcast/rb-podcast-add-dialog.c:794 sources/rb-library-source.c:134
-#: widgets/rb-entry-view.c:1477
+#: widgets/rb-entry-view.c:1473
 msgid "Title"
 msgstr "标题"
 
@@ -3197,7 +3206,7 @@ msgstr "如果正在播放中则暂停回放"
 msgid "Toggle play/pause mode"
 msgstr "切换播放/暂停模式"
 
-#: remote/dbus/rb-client.c:110 shell/rb-shell.c:2303
+#: remote/dbus/rb-client.c:110 shell/rb-shell.c:2369
 msgid "Stop playback"
 msgstr "停止回放"
 
@@ -3323,64 +3332,64 @@ msgstr "h/? - 帮助"
 msgid "q - Quit"
 msgstr "q - 退出"
 
-#: remote/dbus/rb-client.c:549 remote/dbus/rb-client.c:575
-#: remote/dbus/rb-client.c:800 remote/dbus/rb-client.c:884
+#: remote/dbus/rb-client.c:546 remote/dbus/rb-client.c:572
+#: remote/dbus/rb-client.c:797 remote/dbus/rb-client.c:881
 #, c-format
 msgid "Not playing"
 msgstr "没有播放"
 
 #. Translators: title by artist from album
-#: remote/dbus/rb-client.c:750
+#: remote/dbus/rb-client.c:747
 msgid "%tt by %ta from %at"
 msgstr "%ta 的专辑 %at 中的 %tt"
 
 #. Translators: title by artist
-#: remote/dbus/rb-client.c:753
+#: remote/dbus/rb-client.c:750
 msgid "%tt by %ta"
 msgstr "%ta 的 %tt"
 
 #. Translators: title from album
-#: remote/dbus/rb-client.c:756
+#: remote/dbus/rb-client.c:753
 msgid "%tt from %ta"
 msgstr "%ta 中的 %tt"
 
 #. Translators: %te is replaced with elapsed time, %td is replaced with track duration
-#: remote/dbus/rb-client.c:767
+#: remote/dbus/rb-client.c:764
 msgid "[%te of %td]"
 msgstr "[%te/%td]"
 
-#: remote/dbus/rb-client.c:823 remote/dbus/rb-client.c:915
+#: remote/dbus/rb-client.c:820 remote/dbus/rb-client.c:912
 #, c-format
 msgid "Paused"
 msgstr "已暂停"
 
-#: remote/dbus/rb-client.c:867
+#: remote/dbus/rb-client.c:864
 #, c-format
 msgid "Seeked to %s"
 msgstr "定位到 %s"
 
-#: remote/dbus/rb-client.c:901
+#: remote/dbus/rb-client.c:898
 #, c-format
 msgid "Now playing: %s %s"
 msgstr "正在播放：%s %s"
 
-#: remote/dbus/rb-client.c:917
+#: remote/dbus/rb-client.c:914
 #, c-format
 msgid "Unknown playback state: %s"
 msgstr "未知回放状态：%s"
 
-#: remote/dbus/rb-client.c:927
+#: remote/dbus/rb-client.c:924
 #, c-format
 msgid "Volume is now %.02f"
 msgstr "现在音量是%.02f"
 
 #. should print this before dbus setup, really
-#: remote/dbus/rb-client.c:965
+#: remote/dbus/rb-client.c:962
 #, c-format
 msgid "Press 'h' for help."
 msgstr "按 “h” 键获取帮助。"
 
-#: remote/dbus/rb-client.c:1411
+#: remote/dbus/rb-client.c:1408
 #, c-format
 msgid "Playback volume is %f.\n"
 msgstr "播放音量是 %f。\n"
@@ -3472,7 +3481,7 @@ msgstr "%s %s"
 msgid "Scanning"
 msgstr "正在扫描"
 
-#: rhythmdb/rhythmdb-import-job.c:712 shell/rb-track-transfer-batch.c:990
+#: rhythmdb/rhythmdb-import-job.c:712 shell/rb-track-transfer-batch.c:994
 #, c-format
 msgid "%d of %d"
 msgstr "%d / %d"
@@ -3481,7 +3490,7 @@ msgstr "%d / %d"
 msgid "All"
 msgstr "全部"
 
-#: rhythmdb/rhythmdb-tree.c:414
+#: rhythmdb/rhythmdb-tree.c:413
 #, c-format
 msgid ""
 "The database was created by a later version of Rhythmbox.  This version of "
@@ -3738,45 +3747,45 @@ msgstr "未知播放列表：%s"
 msgid "Playlist %s is an automatic playlist"
 msgstr "播放列表 %s 是自动播放列表"
 
-#: shell/rb-shell.c:2051
+#: shell/rb-shell.c:2117
 msgid "Error while saving song information"
 msgstr "保存曲目信息时出错"
 
-#: shell/rb-shell.c:2300
+#: shell/rb-shell.c:2366
 msgid "Pause playback"
 msgstr "暂停播放"
 
-#: shell/rb-shell.c:2307
+#: shell/rb-shell.c:2373
 msgid "Start playback"
 msgstr "开始回放"
 
 #. Translators: %s is the song name
-#: shell/rb-shell.c:2417
+#: shell/rb-shell.c:2483
 #, c-format
 msgid "%s (Paused)"
 msgstr "%s（已暂停）"
 
-#: shell/rb-shell.c:2748 sources/rb-play-queue-source.c:673
+#: shell/rb-shell.c:2814 sources/rb-play-queue-source.c:673
 #, c-format
 msgid "No registered source can handle URI %s"
 msgstr "没有已注册源能够处理 URI %s"
 
-#: shell/rb-shell.c:3072
+#: shell/rb-shell.c:3138
 #, c-format
 msgid "No registered source matches URI %s"
 msgstr "没有已注册源能够匹配 URI %s"
 
-#: shell/rb-shell.c:3105 shell/rb-shell.c:3148
+#: shell/rb-shell.c:3171 shell/rb-shell.c:3214
 #, c-format
 msgid "Unknown song URI: %s"
 msgstr "未知的曲目 URI：%s"
 
-#: shell/rb-shell.c:3157
+#: shell/rb-shell.c:3223
 #, c-format
 msgid "Unknown property %s"
 msgstr "未知属性 %s"
 
-#: shell/rb-shell.c:3171
+#: shell/rb-shell.c:3237
 #, c-format
 msgid "Invalid property type %s for property %s"
 msgstr "无效的属性类型 %s 为属性 %s"
@@ -4036,7 +4045,7 @@ msgstr "艺人/专辑"
 msgid "Artist - Album"
 msgstr "艺人 - 专辑"
 
-#: sources/rb-library-source.c:124 widgets/rb-entry-view.c:1507
+#: sources/rb-library-source.c:124 widgets/rb-entry-view.c:1503
 #: widgets/rb-library-browser.c:136
 msgid "Album"
 msgstr "专辑"
@@ -4074,20 +4083,20 @@ msgstr "选择库位置"
 msgid "Multiple locations set"
 msgstr "多个位置设定"
 
-#: sources/rb-library-source.c:1044
+#: sources/rb-library-source.c:1041
 msgid "Example Path:"
 msgstr "示例路径："
 
-#: sources/rb-library-source.c:1198 sources/rb-library-source.c:1202
+#: sources/rb-library-source.c:1195 sources/rb-library-source.c:1199
 #: sources/rb-transfer-target.c:234
 msgid "Error transferring track"
 msgstr "传输曲目时出错"
 
-#: sources/rb-library-source.c:1284
+#: sources/rb-library-source.c:1281
 msgid "Copying tracks to the library"
 msgstr "将曲目复制到库中"
 
-#: sources/rb-library-source.c:1358
+#: sources/rb-library-source.c:1355
 msgid "Adding tracks to the library"
 msgstr "将曲目添加到库中"
 
@@ -4240,72 +4249,72 @@ msgstr "约束可变比特率"
 msgid "Default settings"
 msgstr "默认设置"
 
-#: widgets/rb-entry-view.c:1045 widgets/rb-entry-view.c:1569
+#: widgets/rb-entry-view.c:1045 widgets/rb-entry-view.c:1565
 #: widgets/rb-song-info.c:1241
 msgid "Lossless"
 msgstr "无损"
 
-#: widgets/rb-entry-view.c:1466
+#: widgets/rb-entry-view.c:1462
 msgid "Track"
 msgstr "曲目"
 
-#: widgets/rb-entry-view.c:1497
+#: widgets/rb-entry-view.c:1493
 msgid "Composer"
 msgstr "作曲"
 
-#: widgets/rb-entry-view.c:1527
+#: widgets/rb-entry-view.c:1523
 msgid "Comment"
 msgstr "注释"
 
-#: widgets/rb-entry-view.c:1538
+#: widgets/rb-entry-view.c:1534
 msgid "Time"
 msgstr "时间"
 
-#: widgets/rb-entry-view.c:1551
+#: widgets/rb-entry-view.c:1547
 msgid "Year"
 msgstr "年份"
 
-#: widgets/rb-entry-view.c:1564
+#: widgets/rb-entry-view.c:1560
 msgid "Quality"
 msgstr "质量"
 
-#: widgets/rb-entry-view.c:1567
+#: widgets/rb-entry-view.c:1563
 msgid "000 kbps"
 msgstr "000 kbps"
 
-#: widgets/rb-entry-view.c:1578
+#: widgets/rb-entry-view.c:1574
 msgid "Rating"
 msgstr "评分"
 
-#: widgets/rb-entry-view.c:1601
+#: widgets/rb-entry-view.c:1597
 msgid "Play Count"
 msgstr "播放计数"
 
-#: widgets/rb-entry-view.c:1614
+#: widgets/rb-entry-view.c:1610
 msgid "Last Played"
 msgstr "上次播放"
 
-#: widgets/rb-entry-view.c:1627
+#: widgets/rb-entry-view.c:1623
 msgid "Date Added"
 msgstr "添加的日期"
 
-#: widgets/rb-entry-view.c:1639
+#: widgets/rb-entry-view.c:1635
 msgid "Last Seen"
 msgstr "上次看过"
 
-#: widgets/rb-entry-view.c:1650
+#: widgets/rb-entry-view.c:1646
 msgid "Location"
 msgstr "位置"
 
-#: widgets/rb-entry-view.c:1660
+#: widgets/rb-entry-view.c:1656
 msgid "BPM"
 msgstr "BPM"
 
-#: widgets/rb-entry-view.c:1948
+#: widgets/rb-entry-view.c:1944
 msgid "Now Playing"
 msgstr "正在播放"
 
-#: widgets/rb-entry-view.c:2013
+#: widgets/rb-entry-view.c:2009
 msgid "Playback Error"
 msgstr "回放错误"
 
