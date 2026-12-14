@@ -58,7 +58,11 @@ class LrclibParser (object):
 			# just take the first one?
 			if isinstance(j, list) and len(j) > 0:
 				l = j[0]
-				lyrics = l.get('plainLyrics')
+				if l.get('instrumental'):
+					lyrics = ''
+				else:
+					lyrics = l.get('plainLyrics', '')
+
 				lyrics += "\n\nLyrics provided by lrclib.net"
 
 				callback (lyrics, *data)
