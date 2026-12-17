@@ -16,8 +16,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhythmbox\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/rhythmbox/issues/\n"
-"POT-Creation-Date: 2026-11-07 09:24+0000\n"
-"PO-Revision-Date: 2026-11-12 08:00+0300\n"
+"POT-Creation-Date: 2026-12-14 12:56+0000\n"
+"PO-Revision-Date: 2026-12-17 08:00+0300\n"
 "Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -121,7 +121,7 @@ msgstr "En İyiler"
 #: data/org.gnome.Rhythmbox3.desktop.in:2
 #: data/org.gnome.Rhythmbox3.device.desktop.in:2
 #: data/org.gnome.Rhythmbox3.metainfo.xml.in:8 shell/main.c:72
-#: shell/rb-shell.c:512 shell/rb-shell.c:2397
+#: shell/rb-shell.c:513 shell/rb-shell.c:2463
 msgid "Rhythmbox"
 msgstr "Rhythmbox"
 
@@ -438,8 +438,8 @@ msgstr "Kütüphanenize eklemek için içinde müzik olan konum seçin:"
 msgid "Import"
 msgstr "İçe Aktar"
 
-#: data/ui/import-dialog.ui:66 data/ui/podcast-add-dialog.ui:45
-#: plugins/gpodder/gpodder.py:614
+#: data/ui/import-dialog.ui:66 data/ui/new-plugins-dialog.ui:25
+#: data/ui/podcast-add-dialog.ui:45 plugins/gpodder/gpodder.py:614
 msgid "Close"
 msgstr "Kapat"
 
@@ -568,6 +568,15 @@ msgstr "Eşzamanla"
 #: data/ui/missing-files-popup.ui:10
 msgid "_Properties"
 msgstr "_Özellikler"
+
+#: data/ui/new-plugins-dialog.ui:52
+msgid ""
+"These plugins have been installed since the last time you started "
+"Rhythmbox.\n"
+"You can find the full list in the Plugins tab of the Preferences window."
+msgstr ""
+"Rhythmbox’ı son çalıştırmanızdan sonra şu eklentiler kuruldu.\n"
+"Tercihler penceresinin Eklentiler sekmesinde tüm listeyi bulabilirsiniz."
 
 #: data/ui/playback-prefs.ui:28
 msgid "Player Backend"
@@ -823,17 +832,17 @@ msgid "Albu_m:"
 msgstr "Albü_m:"
 
 #: data/ui/song-info-multiple.ui:61 data/ui/song-info.ui:165
-#: plugins/audiocd/album-info.ui:30
+#: plugins/audiocd/album-info.ui:31
 msgid "_Artist:"
 msgstr "_Sanatçı:"
 
 #: data/ui/song-info-multiple.ui:75 data/ui/song-info.ui:117
-#: plugins/audiocd/album-info.ui:58 plugins/iradio/station-properties.ui:55
+#: plugins/audiocd/album-info.ui:59 plugins/iradio/station-properties.ui:55
 msgid "_Genre:"
 msgstr "_Tür:"
 
 #: data/ui/song-info-multiple.ui:132 data/ui/song-info.ui:226
-#: plugins/audiocd/album-info.ui:128
+#: plugins/audiocd/album-info.ui:129
 msgid "_Year:"
 msgstr "_Yıl:"
 
@@ -1010,8 +1019,8 @@ msgstr "%d %b %Y"
 #: rhythmdb/rhythmdb-entry-type.c:381 rhythmdb/rhythmdb-entry-type.c:387
 #: rhythmdb/rhythmdb-entry-type.c:392 rhythmdb/rhythmdb-entry-type.c:403
 #: rhythmdb/rhythmdb-entry-type.c:407 rhythmdb/rhythmdb-metadata-cache.c:309
-#: rhythmdb/rhythmdb-tree.c:1368 rhythmdb/rhythmdb-tree.c:1372
-#: rhythmdb/rhythmdb-tree.c:1376 rhythmdb/rhythmdb-tree.c:1380
+#: rhythmdb/rhythmdb-tree.c:1367 rhythmdb/rhythmdb-tree.c:1371
+#: rhythmdb/rhythmdb-tree.c:1375 rhythmdb/rhythmdb-tree.c:1379
 #: shell/rb-shell-player.c:873 shell/rb-shell-player.c:2718
 #: shell/rb-shell-player.c:2720 widgets/rb-entry-view.c:1025
 #: widgets/rb-entry-view.c:1047 widgets/rb-entry-view.c:1538
@@ -1197,15 +1206,15 @@ msgstr "Yeni çizim seç"
 msgid "_Select"
 msgstr "_Seç"
 
-#: plugins/audiocd/album-info.ui:16
+#: plugins/audiocd/album-info.ui:17
 msgid "A_lbum:"
 msgstr "A_lbüm:"
 
-#: plugins/audiocd/album-info.ui:44
+#: plugins/audiocd/album-info.ui:45
 msgid "Artist s_ort order:"
 msgstr "Sanatçı s_ıralama düzeni:"
 
-#: plugins/audiocd/album-info.ui:161
+#: plugins/audiocd/album-info.ui:162
 msgid "_Disc:"
 msgstr "_Disk:"
 
@@ -2694,7 +2703,8 @@ msgstr "Belirli adres:"
 msgid ""
 "MPD is not a secure protocol and should only be used on trusted networks."
 msgstr ""
-"MPD güvenli iletişim kuralı değildir ve yalnızca güvenilir ağlarda kullanılmalıdır."
+"MPD güvenli iletişim kuralı değildir ve yalnızca güvenilir ağlarda "
+"kullanılmalıdır."
 
 #: plugins/mpdserver/mpdserver-config.ui:160
 msgid "Enable MDNS discovery"
@@ -2705,8 +2715,8 @@ msgid ""
 "Find MPD clients on the <a href=\"https://musicpd.org/clients\">MPD website</"
 "a>"
 msgstr ""
-"<a href=\"https://musicpd.org/clients\">MPD web sitesinde</a> MPD istemcileri "
-"bul"
+"<a href=\"https://musicpd.org/clients\">MPD web sitesinde</a> MPD "
+"istemcileri bul"
 
 #: plugins/mpdserver/mpdserver.plugin.desktop.in:6
 msgid "MPD Server"
@@ -3230,7 +3240,7 @@ msgstr "Oynatılıyorsa oynatmayı duraklat"
 msgid "Toggle play/pause mode"
 msgstr "Çalma/bekleme durumları arasında geçiş yap"
 
-#: remote/dbus/rb-client.c:110 shell/rb-shell.c:2303
+#: remote/dbus/rb-client.c:110 shell/rb-shell.c:2369
 msgid "Stop playback"
 msgstr "Çalmayı durdur"
 
@@ -3505,7 +3515,7 @@ msgstr "%s ve %s"
 msgid "Scanning"
 msgstr "Taranıyor"
 
-#: rhythmdb/rhythmdb-import-job.c:712 shell/rb-track-transfer-batch.c:990
+#: rhythmdb/rhythmdb-import-job.c:712 shell/rb-track-transfer-batch.c:994
 #, c-format
 msgid "%d of %d"
 msgstr "%d / %d"
@@ -3514,7 +3524,7 @@ msgstr "%d / %d"
 msgid "All"
 msgstr "Tümü"
 
-#: rhythmdb/rhythmdb-tree.c:414
+#: rhythmdb/rhythmdb-tree.c:413
 #, c-format
 msgid ""
 "The database was created by a later version of Rhythmbox.  This version of "
@@ -3720,45 +3730,45 @@ msgstr "Bilinmeyen çalma listesi: %s"
 msgid "Playlist %s is an automatic playlist"
 msgstr "%s, otomatik çalma listesidir"
 
-#: shell/rb-shell.c:2051
+#: shell/rb-shell.c:2117
 msgid "Error while saving song information"
 msgstr "Parça bilgisi kaydedilirken hata oluştu"
 
-#: shell/rb-shell.c:2300
+#: shell/rb-shell.c:2366
 msgid "Pause playback"
 msgstr "Çalmayı duraklat"
 
-#: shell/rb-shell.c:2307
+#: shell/rb-shell.c:2373
 msgid "Start playback"
 msgstr "Çalmayı başlat"
 
 #. Translators: %s is the song name
-#: shell/rb-shell.c:2417
+#: shell/rb-shell.c:2483
 #, c-format
 msgid "%s (Paused)"
 msgstr "%s (Duraklatıldı)"
 
-#: shell/rb-shell.c:2748 sources/rb-play-queue-source.c:673
+#: shell/rb-shell.c:2814 sources/rb-play-queue-source.c:673
 #, c-format
 msgid "No registered source can handle URI %s"
 msgstr "Kayıtlı hiçbir kaynak %s URI’sini işleyemez"
 
-#: shell/rb-shell.c:3072
+#: shell/rb-shell.c:3138
 #, c-format
 msgid "No registered source matches URI %s"
 msgstr "Kayıtlı hiçbir kaynak URI %s ile eşleşmiyor"
 
-#: shell/rb-shell.c:3105 shell/rb-shell.c:3148
+#: shell/rb-shell.c:3171 shell/rb-shell.c:3214
 #, c-format
 msgid "Unknown song URI: %s"
 msgstr "Bilinmeyen parça adresi: %s"
 
-#: shell/rb-shell.c:3157
+#: shell/rb-shell.c:3223
 #, c-format
 msgid "Unknown property %s"
 msgstr "Bilinmeyen özellik %s"
 
-#: shell/rb-shell.c:3171
+#: shell/rb-shell.c:3237
 #, c-format
 msgid "Invalid property type %s for property %s"
 msgstr "%s özellik türü %s özelliği için geçersiz"
